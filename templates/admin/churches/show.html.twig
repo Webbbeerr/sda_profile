@@ -1,0 +1,274 @@
+{% extends 'admin/layout.html.twig' %}
+
+{% block title %}{{ church.name }}{% endblock %}
+{% block page_title %}Church Details{% endblock %}
+{% block page_subtitle %}Viewing {{ church.name }}{% endblock %}
+
+{% block topbar_actions %}
+<a href="{{ path('admin_churches_edit', {id: church.id}) }}" class="btn btn-sm btn-primary btn-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10" />
+    </svg>
+    Edit
+</a>
+<a href="{{ path('admin_churches_index') }}" class="btn btn-sm btn-secondary btn-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 15 3 9m0 0 6-6M3 9h12a6 6 0 0 1 0 12h-3" />
+    </svg>
+    Back to Churches
+</a>
+{% endblock %}
+
+{% block content %}
+{# ===== Hero Card ===== #}
+<div class="profile-hero">
+    <div class="profile-hero-content">
+        <div class="profile-avatar">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width: 28px; height: 28px;">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3H21m-3.75 3H21" />
+            </svg>
+        </div>
+        <div class="profile-hero-info">
+            <h2 class="profile-name">{{ church.name }}</h2>
+            <p class="profile-email">{{ church.leader }}</p>
+            <div class="profile-badges">
+                <span class="badge badge-purple">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 12px; height: 12px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z" />
+                    </svg>
+                    {{ church.numberOfMembers }} Member{{ church.numberOfMembers != 1 ? 's' : '' }}
+                </span>
+                <span class="badge badge-blue">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 12px; height: 12px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" />
+                    </svg>
+                    {{ church.district.name }}
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+
+{# ===== Detail Sections ===== #}
+<div class="detail-cards-grid">
+    {# --- Church Info --- #}
+    <div class="detail-card">
+        <div class="detail-card-header">
+            <div class="detail-card-header-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+                </svg>
+            </div>
+            <div>
+                <h3>Church Information</h3>
+                <p>Core details about this church</p>
+            </div>
+        </div>
+        <div class="detail-card-body">
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3H21m-3.75 3H21" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Name</span>
+                    <span class="detail-value">{{ church.name }}</span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Leader</span>
+                    <span class="detail-value">{{ church.leader }}</span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Mission</span>
+                    <span class="detail-value">
+                        <a href="{{ path('admin_missions_show', {id: church.mission.id}) }}" class="detail-link">{{ church.mission.name }}</a>
+                    </span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">District</span>
+                    <span class="detail-value">
+                        <a href="{{ path('admin_districts_show', {id: church.district.id}) }}" class="detail-link">{{ church.district.name }}</a>
+                    </span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Total Members</span>
+                    <span class="detail-value">{{ church.numberOfMembers }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {# --- Location Info --- #}
+    <div class="detail-card">
+        <div class="detail-card-header">
+            <div class="detail-card-header-icon green">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                </svg>
+            </div>
+            <div>
+                <h3>Location</h3>
+                <p>Geographic details of this church</p>
+            </div>
+        </div>
+        <div class="detail-card-body">
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498 4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 0 0-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0Z" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Region</span>
+                    <span class="detail-value">{{ church.region|default('Not specified') }}</span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Province</span>
+                    <span class="detail-value">{{ church.province|default('Not specified') }}</span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3H21m-3.75 3H21" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Municipality</span>
+                    <span class="detail-value">{{ church.municipality|default('Not specified') }}</span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Barangay</span>
+                    <span class="detail-value">{{ church.barangay|default('Not specified') }}</span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-item-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+                    </svg>
+                </div>
+                <div class="detail-item-content">
+                    <span class="detail-label">Street Address</span>
+                    <span class="detail-value">{{ church.address|default('Not provided') }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{# ===== Members Table ===== #}
+{% if church.members|length > 0 %}
+<div class="detail-card" style="margin-top: 1.5rem;">
+    <div class="detail-card-header">
+        <div class="detail-card-header-icon amber">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z" />
+            </svg>
+        </div>
+        <div>
+            <h3>Members ({{ church.numberOfMembers }})</h3>
+            <p>Members of this church</p>
+        </div>
+    </div>
+    <div class="detail-card-table">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Member</th>
+                    <th>Phone</th>
+                    <th>Age Group</th>
+                    <th>Status</th>
+                    <th class="actions-cell">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for member in church.members %}
+                <tr>
+                    <td>
+                        <div class="user-cell">
+                            <div class="user-avatar-sm">{{ member.firstName|first|upper }}{{ member.lastName|first|upper }}</div>
+                            <div>
+                                <div class="user-cell-name">{{ member.fullName }}</div>
+                                <div class="user-cell-email">{{ member.email }}</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td>{{ member.phoneNumber|default('—') }}</td>
+                    <td>
+                        {% if member.ageGroup %}
+                            <span class="badge {{ member.ageGroup == 'Youth' ? 'badge-blue' : (member.ageGroup == 'Children' ? 'badge-amber' : 'badge-green') }}">{{ member.ageGroup }}</span>
+                        {% else %}
+                            —
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if member.membershipStatus == 'Active' %}
+                            <span class="badge badge-green">Active</span>
+                        {% elseif member.membershipStatus == 'Inactive' %}
+                            <span class="badge badge-amber">Inactive</span>
+                        {% else %}
+                            <span class="badge badge-gray">{{ member.membershipStatus|default('N/A') }}</span>
+                        {% endif %}
+                    </td>
+                    <td class="actions-cell">
+                        <a href="{{ path('admin_members_show', {id: member.id}) }}" class="table-action-btn" title="View">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                            </svg>
+                        </a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

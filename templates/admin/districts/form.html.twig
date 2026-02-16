@@ -1,0 +1,101 @@
+{% extends 'admin/layout.html.twig' %}
+
+{% block title %}{{ district is defined ? 'Edit District' : 'New District' }}{% endblock %}
+{% block page_title %}{{ district is defined ? 'Edit District' : 'New District' }}{% endblock %}
+{% block page_subtitle %}{{ district is defined ? 'Update district information' : 'Create a new district' }}{% endblock %}
+
+{% block topbar_actions %}
+<a href="{{ path('admin_districts_index') }}" class="btn btn-sm btn-secondary btn-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 15 3 9m0 0 6-6M3 9h12a6 6 0 0 1 0 12h-3" />
+    </svg>
+    Back to Districts
+</a>
+{% endblock %}
+
+{% block content %}
+<form method="post" novalidate>
+    <input type="hidden" name="_token" value="{{ csrf_token(district is defined ? 'edit_district' : 'new_district') }}">
+
+    <div class="form-card">
+        <div class="form-card-header">
+            <div class="form-card-header-icon blue">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3H21m-3.75 3H21" />
+                </svg>
+            </div>
+            <div class="form-card-header-text">
+                <h2>District Details</h2>
+                <p>Provide district information</p>
+            </div>
+        </div>
+        <div class="form-card-body">
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label" for="name">District Name <span class="required">*</span></label>
+                    <div class="admin-input-icon">
+                        <span class="input-prefix-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" />
+                            </svg>
+                        </span>
+                        <input type="text" id="name" name="name" class="form-control {{ errors.name is defined ? 'is-invalid' : '' }}" value="{{ district.name|default('') }}" placeholder="Enter district name" required>
+                    </div>
+                    {% if errors.name is defined %}
+                        <div class="form-error">{{ errors.name }}</div>
+                    {% endif %}
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="leader">Leader <span class="required">*</span></label>
+                    <div class="admin-input-icon">
+                        <span class="input-prefix-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                            </svg>
+                        </span>
+                        <input type="text" id="leader" name="leader" class="form-control {{ errors.leader is defined ? 'is-invalid' : '' }}" value="{{ district.leader|default('') }}" placeholder="Enter leader name" required>
+                    </div>
+                    {% if errors.leader is defined %}
+                        <div class="form-error">{{ errors.leader }}</div>
+                    {% endif %}
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label" for="mission">Mission <span class="required">*</span></label>
+                    <select id="mission" name="mission" class="form-control {{ errors.mission is defined ? 'is-invalid' : '' }}" required>
+                        <option value="">— Select Mission —</option>
+                        {% for m in missions|default([]) %}
+                        <option value="{{ m.id }}" {{ district is defined and district.mission and district.mission.id == m.id ? 'selected' : '' }}>{{ m.name }}</option>
+                        {% endfor %}
+                    </select>
+                    {% if errors.mission is defined %}
+                        <div class="form-error">{{ errors.mission }}</div>
+                    {% endif %}
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="contactInformation">Contact Information</label>
+                    <div class="admin-input-icon">
+                        <span class="input-prefix-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                            </svg>
+                        </span>
+                        <input type="text" id="contactInformation" name="contactInformation" class="form-control" value="{{ district.contactInformation|default('') }}" placeholder="Phone, email, or other contact details">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="form-card-footer">
+            <a href="{{ path('admin_districts_index') }}" class="btn btn-sm btn-secondary">Cancel</a>
+            <button type="submit" class="btn btn-sm btn-primary btn-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                </svg>
+                {{ district is defined ? 'Update District' : 'Create District' }}
+            </button>
+        </div>
+    </div>
+</form>
+{% endblock %}

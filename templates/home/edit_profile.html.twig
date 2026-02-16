@@ -1,0 +1,181 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Profile{% endblock %}
+
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{ asset('css/user-dashboard.css') }}" data-turbo-track="reload">
+{% endblock %}
+
+{% block javascripts %}
+    <script src="{{ asset('js/user-dashboard.js') }}" defer data-turbo-track="reload"></script>
+{% endblock %}
+
+{% block body %}
+{# ── Navbar ── #}
+<nav class="user-navbar">
+    <div class="user-navbar-inner">
+        <a href="{{ path('app_home') }}" class="user-navbar-brand">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            SDA Profile
+        </a>
+        <div class="user-navbar-nav">
+            <a href="{{ path('app_home') }}" class="user-nav-link">Dashboard</a>
+            <a href="{{ path('app_profile') }}" class="user-nav-link">My Profile</a>
+            <a href="{{ path('app_profile_edit') }}" class="user-nav-link active">Edit Profile</a>
+            <a href="{{ path('app_announcements') }}" class="user-nav-link">Announcements</a>
+            <a href="{{ path('app_members') }}" class="user-nav-link">Members</a>
+            <a href="{{ path('app_friends') }}" class="user-nav-link">Friends</a>
+            <a href="{{ path('app_messages') }}" class="user-nav-link">Messages</a>
+        </div>
+        <div class="user-navbar-actions">
+            <div class="user-dropdown" id="userNavDropdown">
+                <button type="button" class="user-dropdown-trigger" id="userNavTrigger" aria-expanded="false">
+                    <div class="user-nav-avatar">{{ app.user.firstName|first|upper }}{{ app.user.lastName|first|upper }}</div>
+                    <span class="user-dropdown-name">{{ app.user.firstName }}</span>
+                    <svg class="user-dropdown-chevron" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                </button>
+                <div class="user-dropdown-menu" id="userNavMenu">
+                    <div class="user-dropdown-header">
+                        <div class="user-dropdown-fullname">{{ app.user.fullName }}</div>
+                        <div class="user-dropdown-email">{{ app.user.email }}</div>
+                    </div>
+                    <div class="user-dropdown-divider"></div>
+                    <a href="{{ path('app_profile') }}" class="user-dropdown-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" /></svg>
+                        My Profile
+                    </a>
+                    <a href="{{ path('app_profile_edit') }}" class="user-dropdown-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931ZM19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10" /></svg>
+                        Edit Profile
+                    </a>
+                    <a href="{{ path('app_change_password') }}" class="user-dropdown-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.325.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 0 1 1.37.49l1.296 2.247a1.125 1.125 0 0 1-.26 1.431l-1.003.827c-.293.241-.438.613-.43.992a7.723 7.723 0 0 1 0 .255c-.008.378.137.75.43.991l1.004.827c.424.35.534.955.26 1.43l-1.298 2.247a1.125 1.125 0 0 1-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.47 6.47 0 0 1-.22.128c-.331.183-.581.495-.644.869l-.213 1.281c-.09.543-.56.94-1.11.94h-2.594c-.55 0-1.019-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 0 1-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 0 1-1.369-.49l-1.297-2.247a1.125 1.125 0 0 1 .26-1.431l1.004-.827c.292-.24.437-.613.43-.991a6.932 6.932 0 0 1 0-.255c.007-.38-.138-.751-.43-.992l-1.004-.827a1.125 1.125 0 0 1-.26-1.43l1.297-2.247a1.125 1.125 0 0 1 1.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.086.22-.128.332-.183.582-.495.644-.869l.214-1.28Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg>
+                        Settings
+                    </a>
+                    <div class="user-dropdown-divider"></div>
+                    <a href="{{ path('app_logout') }}" class="user-dropdown-item user-dropdown-danger" data-turbo="false">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" /></svg>
+                        Log out
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="user-form-page">
+    {# ── Flash messages ── #}
+    {% for type in ['success', 'error'] %}
+        {% for message in app.flashes(type) %}
+            <div class="user-alert user-alert-{{ type == 'error' ? 'danger' : type }}">{{ message }}</div>
+        {% endfor %}
+    {% endfor %}
+
+    <form action="{{ path('app_profile_edit') }}" method="POST" novalidate>
+        <input type="hidden" name="_token" value="{{ csrf_token('edit_profile') }}">
+
+        <div class="user-form-cards-grid">
+            {# ── Personal Information ── #}
+            <div class="user-form-card">
+                <div class="user-form-card-header">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    <h2>Personal Information</h2>
+                </div>
+                <div class="user-form-card-body">
+                    <div class="u-form-group">
+                        <label for="firstName" class="u-form-label">First Name <span class="required">*</span></label>
+                        <input type="text" id="firstName" name="firstName" class="u-form-control{{ errors.firstName is defined ? ' is-invalid' : '' }}" value="{{ app.user.firstName }}" required>
+                        {% if errors.firstName is defined %}
+                            <div class="u-form-error">{{ errors.firstName }}</div>
+                        {% endif %}
+                    </div>
+                    <div class="u-form-group">
+                        <label for="middleName" class="u-form-label">Middle Name</label>
+                        <input type="text" id="middleName" name="middleName" class="u-form-control" value="{{ app.user.middleName }}" placeholder="Optional">
+                    </div>
+                    <div class="u-form-group">
+                        <label for="lastName" class="u-form-label">Last Name <span class="required">*</span></label>
+                        <input type="text" id="lastName" name="lastName" class="u-form-control{{ errors.lastName is defined ? ' is-invalid' : '' }}" value="{{ app.user.lastName }}" required>
+                        {% if errors.lastName is defined %}
+                            <div class="u-form-error">{{ errors.lastName }}</div>
+                        {% endif %}
+                    </div>
+                    <div class="u-form-row">
+                        <div class="u-form-group">
+                            <label for="gender" class="u-form-label">Gender</label>
+                            <select id="gender" name="gender" class="u-form-control">
+                                <option value="">— Select —</option>
+                                <option value="Male"{{ app.user.gender == 'Male' ? ' selected' : '' }}>Male</option>
+                                <option value="Female"{{ app.user.gender == 'Female' ? ' selected' : '' }}>Female</option>
+                            </select>
+                        </div>
+                        <div class="u-form-group">
+                            <label for="dateOfBirth" class="u-form-label">Date of Birth</label>
+                            <input type="date" id="dateOfBirth" name="dateOfBirth" class="u-form-control" value="{{ app.user.dateOfBirth ? app.user.dateOfBirth|date('Y-m-d') : '' }}">
+                            <div class="u-form-hint">Age group is calculated automatically.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            {# ── Contact Information ── #}
+            <div class="user-form-card">
+                <div class="user-form-card-header">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <h2>Contact Information</h2>
+                </div>
+                <div class="user-form-card-body">
+                    <div class="u-form-group">
+                        <label for="email" class="u-form-label">Email Address</label>
+                        <input type="email" id="email" class="u-form-control" value="{{ app.user.email }}" disabled>
+                        <div class="u-form-hint">Contact an administrator to change your email.</div>
+                    </div>
+                    <div class="u-form-group">
+                        <label for="phoneNumber" class="u-form-label">Phone Number</label>
+                        <input type="text" id="phoneNumber" name="phoneNumber" class="u-form-control" value="{{ app.user.phoneNumber }}" placeholder="e.g. 09XX XXX XXXX">
+                    </div>
+                    <div class="u-form-group">
+                        <label for="address" class="u-form-label">Address</label>
+                        <textarea id="address" name="address" class="u-form-control" rows="3" placeholder="Street, Barangay, City, Province">{{ app.user.address }}</textarea>
+                    </div>
+                </div>
+            </div>
+
+            {# ── Church & Organization (read-only, full width) ── #}
+            <div class="user-form-card user-form-cards-full">
+                <div class="user-form-card-header">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205 3 1m1.5.5-1.5-.5M6.75 7.364V3h-3v18m3-13.636 10.5-3.819" /></svg>
+                    <h2>Church & Organization</h2>
+                </div>
+                <div class="user-form-card-body">
+                    <div class="u-form-row">
+                        <div class="u-form-group">
+                            <label class="u-form-label">Mission</label>
+                            <input type="text" class="u-form-control" value="{{ app.user.mission ? app.user.mission.name : '—' }}" disabled>
+                        </div>
+                        <div class="u-form-group">
+                            <label class="u-form-label">District</label>
+                            <input type="text" class="u-form-control" value="{{ app.user.district ? app.user.district.name : '—' }}" disabled>
+                        </div>
+                    </div>
+                    <div class="u-form-row">
+                        <div class="u-form-group">
+                            <label class="u-form-label">Church</label>
+                            <input type="text" class="u-form-control" value="{{ app.user.church ? app.user.church.name : '—' }}" disabled>
+                        </div>
+                        <div class="u-form-group">
+                            <label class="u-form-label">Membership Status</label>
+                            <input type="text" class="u-form-control" value="{{ app.user.membershipStatus ? app.user.membershipStatus : '—' }}" disabled>
+                        </div>
+                    </div>
+                    <div class="u-form-hint">Church, district, mission and status can only be changed by an administrator.</div>
+                </div>
+                <div class="u-form-actions">
+                    <a href="{{ path('app_profile') }}" class="u-btn u-btn-secondary">Cancel</a>
+                    <button type="submit" class="u-btn u-btn-primary">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,396 @@
+{
+  "regions": [
+    {
+      "name": "NCR - National Capital Region",
+      "provinces": [
+        {
+          "name": "City of Manila",
+          "municipalities": [
+            {"name": "Manila", "barangays": ["Binondo", "Ermita", "Intramuros", "Malate", "Paco", "Pandacan", "Quiapo", "Sampaloc", "San Andres", "San Miguel", "San Nicolas", "Santa Ana", "Santa Cruz", "Santa Mesa", "Tondo"]}
+          ]
+        },
+        {
+          "name": "NCR - Second District",
+          "municipalities": [
+            {"name": "Mandaluyong", "barangays": ["Addition Hills", "Bagong Silang", "Barangka Drive", "Barangka Ibaba", "Barangka Ilaya", "Burol", "Highway Hills", "Hulo", "Mabini-J. Rizal", "Malamig", "Namayan", "Old Zaniga", "Plainview", "Pleasant Hills", "Poblacion", "Vergara", "Wack-Wack Greenhills"]},
+            {"name": "Marikina", "barangays": ["Barangka", "Calumpang", "Concepcion Dos", "Concepcion Uno", "Fortune", "Industrial Valley", "Jesus de la Peña", "Malanday", "Nangka", "Parang", "San Roque", "Santa Elena", "Santo Niño", "Tañong", "Tumana"]},
+            {"name": "Pasig", "barangays": ["Bagong Ilog", "Bambang", "Buting", "Caniogan", "Kalawaan", "Kapasigan", "Kapitolyo", "Manggahan", "Maybunga", "Oranbo", "Palatiw", "Pinagbuhatan", "Rosario", "Sagad", "San Joaquin", "San Miguel", "Santa Cruz", "Santa Lucia", "Santa Rosa", "Santolan", "Ugong"]},
+            {"name": "Quezon City", "barangays": ["Alicia", "Apolonio Samson", "Aurora", "Bagbag", "Bagong Lipunan ng Crame", "Bagong Pag-asa", "Bahay Toro", "Balingasa", "Balintawak", "Batasan Hills", "BF Homes", "Blue Ridge A", "Blue Ridge B", "Botocan", "Central", "Commonwealth", "Culiat", "Damar", "Damayan", "Del Monte", "Doña Imelda", "Duyan-Duyan", "E. Rodriguez", "East Kamias", "Escopa I", "Escopa II", "Fairview", "Greater Lagro", "Holy Spirit", "Horseshoe", "Kaligayahan", "Kalusugan", "Kamuning", "Katipunan", "Krus na Ligas", "Laging Handa", "Libis", "Loyola Heights", "Maharlika", "Malaya", "Mangga", "Manresa", "Mariana", "Masagana", "Masambong", "Matandang Balara", "Milagrosa", "N.S. Amoranto", "Nagkaisang Nayon", "New Era", "North Fairview", "Novaliches Proper", "Obrero", "Old Capitol Site", "Paang Bundok", "Pag-ibig sa Nayon", "Paligsahan", "Paltok", "Pansol", "Paraiso", "Pasong Putik Proper", "Pasong Tamo", "Payatas", "Phil-Am", "Pinagkaisahan", "Pinyahan", "Project 6", "Quirino 2-A", "Quirino 2-B", "Quirino 2-C", "Ramon Magsaysay", "Sacred Heart", "San Agustin", "San Antonio", "San Bartolome", "San Isidro Labrador", "San Jose", "San Martin de Porres", "San Roque", "San Vicente", "Santa Cruz", "Santa Lucia", "Santa Monica", "Santo Cristo", "Santo Domingo", "Santo Niño", "Santol", "Sauyo", "Siena", "Silangan", "Socorro", "South Triangle", "Tagumpay", "Talayan", "Tandang Sora", "Tatalon", "Teachers Village East", "Teachers Village West", "U.P. Campus", "U.P. Village", "Ugong Norte", "Unang Sigaw", "Valencia", "Vasra", "Veterans Village", "Villa Maria Clara", "West Kamias", "West Triangle", "White Plains"]}
+          ]
+        },
+        {
+          "name": "NCR - Third District",
+          "municipalities": [
+            {"name": "Caloocan", "barangays": ["Bagong Barrio", "Baesa", "Balintawak", "Camarin", "Deparo", "Grace Park East", "Grace Park West", "Llano", "Maypajo", "Novaliches North", "Novaliches South", "Sangandaan", "Tala", "Talipapa", "Zabarte"]},
+            {"name": "Malabon", "barangays": ["Acacia", "Baritan", "Bayan-Bayanan", "Catmon", "Concepcion", "Dampalit", "Flores", "Hulong Duhat", "Ibaba", "Longos", "Maysilo", "Muzon", "Niugan", "Panghulo", "Potrero", "San Agustin", "Santolan", "Tañong", "Tinajeros", "Tonsuya", "Tugatog"]},
+            {"name": "Navotas", "barangays": ["Bagumbayan North", "Bagumbayan South", "Bangculasi", "Daanghari", "Navotas East", "Navotas West", "North Bay Boulevard North", "North Bay Boulevard South", "San Jose", "San Rafael Village", "San Roque", "Sipac-Almacen", "Tangos", "Tanza"]},
+            {"name": "Valenzuela", "barangays": ["Arkong Bato", "Balangkas", "Bignay", "Bisig", "Canumay East", "Canumay West", "Coloong", "Dalandanan", "Gen. T. de Leon", "Isla", "Karuhatan", "Lawang Bato", "Lingunan", "Mabolo", "Malanday", "Malinta", "Mapulang Lupa", "Marulas", "Maysan", "Pariancillo Villa", "Paso de Blas", "Parada", "Pinalagad", "Polo", "Punturin", "Rincon", "Tagalag", "Ugong", "Viente Reales", "Wawang Pulo"]}
+          ]
+        },
+        {
+          "name": "NCR - Fourth District",
+          "municipalities": [
+            {"name": "Las Piñas", "barangays": ["Almanza Uno", "Almanza Dos", "B.F. International Village", "Daniel Fajardo", "Elias Aldana", "Ilaya", "Manuyo Uno", "Manuyo Dos", "Pamplona Uno", "Pamplona Dos", "Pamplona Tres", "Pilar", "Pulang Lupa Uno", "Pulang Lupa Dos", "Talon Uno", "Talon Dos", "Talon Tres", "Talon Kuatro", "Talon Singko", "Zapote"]},
+            {"name": "Makati", "barangays": ["Bangkal", "Bel-Air", "Carmona", "Cembo", "Comembo", "Dasmariñas", "East Rembo", "Forbes Park", "Guadalupe Nuevo", "Guadalupe Viejo", "Kasilawan", "La Paz", "Magallanes", "Olympia", "Palanan", "Pemberton", "Pinagkaisahan", "Pio del Pilar", "Poblacion", "Post Proper Northside", "Post Proper Southside", "Rizal", "San Antonio", "San Isidro", "San Lorenzo", "Santa Cruz", "Singkamas", "South Cembo", "Tejeros", "Urdaneta", "Valenzuela", "West Rembo"]},
+            {"name": "Muntinlupa", "barangays": ["Alabang", "Ayala Alabang", "Bayanan", "Buli", "Cupang", "New Alabang Village", "Poblacion", "Putatan", "Sucat", "Tunasan"]},
+            {"name": "Parañaque", "barangays": ["B.F. Homes", "Baclaran", "Don Bosco", "Don Galo", "La Huerta", "Marcelo Green Village", "Merville", "Moonwalk", "San Antonio", "San Isidro", "San Martin de Porres", "Santo Niño", "Sun Valley", "Tambo", "Vitalez"]},
+            {"name": "Pasay", "barangays": ["Baclaran", "Bay City", "Cartimar", "Don Carlos", "La Huerta", "Malibay", "Maricaban", "Newport City", "Pasay Proper", "San Isidro", "San Jose", "San Rafael", "Santa Clara", "Santo Niño", "Villamor Airbase"]},
+            {"name": "Pateros", "barangays": ["Aguho", "Magtanggol", "Martires del 96", "Poblacion", "San Pedro", "San Roque", "Santa Ana", "Santo Rosario-Kanluran", "Santo Rosario-Silangan", "Tabacalera"]},
+            {"name": "San Juan", "barangays": ["Addition Hills", "Batis", "Corazon de Jesus", "Ermitaño", "Greenhills", "Isabelita", "Kabayanan", "Little Baguio", "Maytunas", "Onse", "Pasadena", "Pedro Cruz", "Progreso", "Rivera", "Salapan", "San Perfecto", "Santa Lucia", "St. Joseph", "Tibagan", "West Crame"]},
+            {"name": "Taguig", "barangays": ["Bagumbayan", "Bambang", "Calzada", "Central Bicutan", "Central Signal Village", "Comembo", "East Rembo", "Fort Bonifacio", "Hagonoy", "Ibayo-Tipas", "Katuparan", "Ligid-Tipas", "Lower Bicutan", "Maharlika Village", "Napindan", "New Lower Bicutan", "North Daang Hari", "North Signal Village", "Palingon", "Pinagsama", "San Miguel", "Santa Ana", "South Daang Hari", "South Signal Village", "Tanyag", "Tuktukan", "Upper Bicutan", "Ususan", "Wawa", "West Rembo", "Western Bicutan"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAR - Cordillera Administrative Region",
+      "provinces": [
+        {
+          "name": "Abra",
+          "municipalities": [
+            {"name": "Bangued", "barangays": ["Agtangao", "Angad", "Ba-ug", "Cababuyan", "Cosili East", "Cosili West", "Dangdangla", "Lingtan", "Macarcarmay", "Patucannay", "Poblacion", "Sagap", "San Antonio", "Santa Rosa", "Zone 1", "Zone 2", "Zone 3", "Zone 4", "Zone 5", "Zone 6", "Zone 7"]},
+            {"name": "Dolores", "barangays": ["Bacooc", "Calao", "Poblacion", "Sapdaan", "Talogtog"]},
+            {"name": "La Paz", "barangays": ["Benben", "Bulbulala", "Buli", "Caabiangnan", "Poblacion", "San Gregorio", "Udangan"]}
+          ]
+        },
+        {
+          "name": "Benguet",
+          "municipalities": [
+            {"name": "Baguio City", "barangays": ["A. Bonifacio-Caguioa-Rimando (ABCR)", "Abanao-Zandueta-Kayong-Chugum-Otek (AZKCO)", "Atok Trail", "Aurora Hill Proper", "Aurora Hill North Central", "Aurora Hill South Central", "BGH Compound", "Brookside", "Burnham-Legarda-Kisad", "Cabinet Hill-Teacher's Camp", "Camdas Subdivision", "Camp 7", "Camp 8", "Camp Allen", "Campo Filipino", "City Camp Central", "City Camp Proper", "Country Club Village", "Cresencia Village", "DPS Area", "Dizon Subdivision", "Dominican Hill-Mirador", "Engineer's Hill", "Fairview Village", "Ferdinand", "Fort del Pilar", "Gabriela Silang", "General Emilio Aguinaldo", "General Luna Lower", "General Luna Upper", "Gibraltar", "Greenwater Village", "Guisad Central", "Guisad Sorong", "Happy Hollow", "Happy Homes-Campo Sioco", "Harrison-Claudio Carantes", "Hillside", "Holy Ghost Extension", "Holy Ghost Proper", "Honeymoon", "Imelda R. Marcos", "Irisan", "Kabayanihan", "Kagitingan", "Kayang-Hilltop", "Kias", "Loakan Proper", "Lopez Jaena", "Lourdes Subdivision", "Lourdes Extension", "Lualhati", "Lucnab", "Magsaysay Lower", "Magsaysay Upper", "Malcolm Square-Perfecto", "Manuel A. Roxas", "Market Subdivision", "Middle Quezon Hill", "Military Cut-Off", "Mines View Park", "Modern Site East", "Modern Site West", "MRR-Queen of Peace", "New Lucban", "Outlook Drive", "Pacdal", "Padre Burgos", "Padre Zamora", "Palma-Urbano", "Phil-Am", "Pinget", "Pinsao Pilot Project", "Pinsao Proper", "Poliwes", "Pucsusan", "Quezon Hill Proper", "Quezon Hill Upper", "Quirino-Magsaysay Lower", "Quirino-Magsaysay Upper", "Rizal Monument Area", "Rock Quarry Lower", "Rock Quarry Middle", "Rock Quarry Upper", "Saint Joseph Village", "Salud Mitra", "San Antonio Village", "San Luis Village", "San Roque Village", "San Vicente", "Sanitary Camp North", "Sanitary Camp South", "Santa Escolastica", "Sto. Rosario", "Santo Tomas Proper", "Santo Tomas School Area", "Scout Barrio", "Session Road Area", "Slaughter House Area", "South Drive", "Teodora Alonzo", "Trancoville", "Victoria Village"]},
+            {"name": "La Trinidad", "barangays": ["Alapang", "Alno", "Ambiong", "Bahong", "Balili", "Beckel", "Betag", "Bineng", "Cruz", "Lubas", "Pico", "Poblacion", "Puguis", "Shilan", "Tawang", "Wangal"]},
+            {"name": "Itogon", "barangays": ["Ampucao", "Dalupirip", "Gumatdang", "Loacan", "Poblacion", "Tinongdan", "Tuding", "Ucab", "Virac"]}
+          ]
+        },
+        {
+          "name": "Mountain Province",
+          "municipalities": [
+            {"name": "Bontoc", "barangays": ["Alab Oriente", "Alab Proper", "Balili", "Bayyo", "Bontoc Ili", "Calutit", "Dalican", "Gonogon", "Guinaang", "Mainit", "Maligcong", "Poblacion", "Samoki", "Talubin", "Tocucan"]},
+            {"name": "Sagada", "barangays": ["Aguid", "Ambasing", "Angkeling", "Antadao", "Bangaan", "Dagdag", "Demang", "Fidelisan", "Kilong", "Madongo", "Nacagang", "Pide", "Poblacion", "Suyo", "Taccong", "Tetep-an Norte", "Tetep-an Sur"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region I - Ilocos Region",
+      "provinces": [
+        {
+          "name": "Ilocos Norte",
+          "municipalities": [
+            {"name": "Laoag City", "barangays": ["Balatong", "Balacad", "Barit", "Buttong", "La Paz", "Nstra. Sra. De Visitacion", "Pila", "Rioeng", "San Bernabe", "San Fulgencio", "San Lorenzo", "San Pedro", "Sta. Joaquina"]},
+            {"name": "Batac City", "barangays": ["Ablan", "Baay", "Baligat", "Bungon", "Colo", "Dariwdiw", "Lacub", "Mabaleng", "Magnuang", "Naguilian", "Payao", "Poblacion", "Quiling Norte", "Quiling Sur", "Tabug"]}
+          ]
+        },
+        {
+          "name": "Ilocos Sur",
+          "municipalities": [
+            {"name": "Vigan City", "barangays": ["Barangay I (Poblacion)", "Barangay II (Poblacion)", "Barangay III (Poblacion)", "Barangay IV (Poblacion)", "Barangay V (Poblacion)", "Barangay VI (Poblacion)", "Barangay VII", "Barangay VIII", "Barangay IX", "Ayusan Norte", "Ayusan Sur", "Barraca", "Beddeng Daya", "Beddeng Laud", "Bongtolan", "Bulala", "Cabalangegan", "Cabaroan Daya", "Cabaroan Laud", "Camangaan", "Capangpangan", "Mindoro", "Pantay Daya", "Pantay Fatima", "Pantay Laud", "Paoa", "Raois", "Rugsuanan", "Salindeg", "San Jose", "San Julian Norte", "San Julian Sur", "San Pedro", "Tamag"]},
+            {"name": "Candon City", "barangays": ["Bagar", "Darapidap", "Oaig-Daya", "Pacanaoayan", "Palanas", "Patpata", "Poblacion East", "Poblacion West", "San Agustin", "San Jose", "San Juan", "Santo Tomas"]}
+          ]
+        },
+        {
+          "name": "La Union",
+          "municipalities": [
+            {"name": "San Fernando City", "barangays": ["Bacsil", "Bangcusay", "Bao-as", "Biday", "Cadaclan", "Carlatan", "Catbangen", "Ilocanos Norte", "Ilocanos Sur", "Langcuas", "Madayegdeg", "Namtutan", "Pao Norte", "Pao Sur", "Poro", "Sagayad", "San Agustin", "Sevilla"]},
+            {"name": "Bauang", "barangays": ["Acao", "Baccuit Norte", "Baccuit Sur", "Central East", "Central West", "Disso-or", "Nagrebcan", "Paringao", "Pagdalagan Sur", "Pilar", "Poblacion", "Santiago Norte", "Santiago Sur"]}
+          ]
+        },
+        {
+          "name": "Pangasinan",
+          "municipalities": [
+            {"name": "Dagupan City", "barangays": ["Bacayao Norte", "Bacayao Sur", "Bolosan", "Bonuan Binloc", "Bonuan Boquig", "Bonuan Gueset", "Calmay", "Carael", "Herrero-Perez", "Lasip Chico", "Lasip Grande", "Lomboy", "Lucao", "Malued", "Manguin", "Mayombo", "Pantal", "Poblacion Oeste", "Pogo Chico", "Pogo Grande", "Pugaro Suit", "Salapingao", "Salisay", "Tambac", "Tapuac", "Tebeng"]},
+            {"name": "San Carlos City", "barangays": ["Abanon", "Agdao", "Anando", "Ano", "Bacnar", "Balaya", "Baldog", "Balite Sur", "Balococ", "Bani", "Bolingit", "Cabalitian", "Caboloan", "Cayambanan", "Coliling", "Comalandaman", "Doyong", "Ilang", "Inerangan", "Libas", "Lilimasan", "Lucban", "Mabalbalino", "Palambougan", "Pangalangan", "Poblacion", "Quezon", "Rizal", "Roxas", "Taloy", "Tamayo", "Tandoc"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region II - Cagayan Valley",
+      "provinces": [
+        {
+          "name": "Cagayan",
+          "municipalities": [
+            {"name": "Tuguegarao City", "barangays": ["Annafunan East", "Annafunan West", "Atulayan Norte", "Atulayan Sur", "Bagay", "Buntun", "Caggay", "Capatan", "Caritan Centro", "Caritan Norte", "Caritan Sur", "Cataggaman Nuevo", "Cataggaman Pardo", "Cataggaman Viejo", "Centro", "Gosi Norte", "Gosi Sur", "Larion Alto", "Larion Bajo", "Leonarda", "Libag Norte", "Libag Sur", "Linao East", "Linao Norte", "Linao West", "Nambbalan Norte", "Nambbalan Sur", "Pengue-Ruyu", "San Gabriel", "Tagga", "Tanza", "Ugac Norte", "Ugac Sur"]}
+          ]
+        },
+        {
+          "name": "Isabela",
+          "municipalities": [
+            {"name": "Ilagan City", "barangays": ["Alibagu", "Bao", "Calamagui 2nd", "Centro", "Del Pilar", "Fuyo", "Gappal", "Marana", "Osmena", "Poblacion", "San Felipe", "San Isidro", "Santa Victoria", "Santo Tomas"]}
+          ]
+        },
+        {
+          "name": "Nueva Vizcaya",
+          "municipalities": [
+            {"name": "Bayombong", "barangays": ["Bonfal East", "Bonfal Proper", "Bonfal West", "Buenavista", "Busilac", "Casat", "Don Domingo Maddela", "Ipil-Cuneg", "Magsaysay Hills", "Poblacion", "San Nicolas Norte", "Santa Rosa", "Vista Alegre"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region III - Central Luzon",
+      "provinces": [
+        {
+          "name": "Bulacan",
+          "municipalities": [
+            {"name": "Malolos City", "barangays": ["Anilao", "Atlag", "Babatnin", "Bagna", "Bagong Bayan", "Bambang", "Bulihan", "Catmon", "Cero", "Cofradia", "Dakila", "Guinhawa", "Liang", "Ligas", "Longos", "Look 1st", "Look 2nd", "Lugam", "Mabolo", "Mambog", "Masile", "Matimbo", "Mojon", "Namayan", "Niugan", "Pamarawan", "Panasahan", "Pinagbakahan", "San Agustin", "San Gabriel", "San Juan", "San Pablo", "San Vicente", "Santiago", "Santisima Trinidad", "Santo Cristo", "Santo Niño", "Santo Rosario", "Sumapang Bata", "Sumapang Matanda", "Taal", "Tikay"]},
+            {"name": "Meycauayan City", "barangays": ["Bagbaguin", "Bahay Pare", "Bancal", "Banga", "Bayugo", "Caingin", "Calvario", "Camalig", "Hanga", "Iba", "Langka", "Lawa", "Libtong", "Liputan", "Longos", "Malhacan", "Pajo", "Pandayan", "Pantoc", "Perez", "Poblacion", "Saluysoy", "Saint Francis", "Tugatog", "Ubihan", "Zamora"]}
+          ]
+        },
+        {
+          "name": "Pampanga",
+          "municipalities": [
+            {"name": "San Fernando City", "barangays": ["Alasas", "Baliti", "Bulaon", "Calulut", "Dela Paz Norte", "Dela Paz Sur", "Del Carmen", "Del Pilar", "Del Rosario", "Dolores", "Juliana", "Lara", "Lourdes", "Magliman", "Maimpis", "Malino", "Malpitic", "Pandaras", "Panipuan", "Poblacion", "Quebiawan", "Saguin", "San Agustin", "San Felipe", "San Isidro", "San Jose", "San Nicolas", "San Pedro Cutud", "Santa Lucia", "Santa Teresita", "Santo Niño", "Santo Rosario", "Sindalan", "Telabastagan"]},
+            {"name": "Angeles City", "barangays": ["Agapito del Rosario", "Amsic", "Anunas", "Balibago", "Capaya", "Claro M. Recto", "Cuayan", "Cutcut", "Cutud", "Lourdes North West", "Lourdes Sur", "Lourdes Sur East", "Malabanias", "Margot", "Mining", "Ninoy Aquino", "Pampang", "Pandan", "Pulung Maragul", "Pulungbulu", "Salapungan", "San Jose", "San Nicolas", "Santa Teresita", "Santo Cristo", "Santo Domingo", "Sapalibutad", "Sapangbato", "Tabun", "Telabastagan"]}
+          ]
+        },
+        {
+          "name": "Tarlac",
+          "municipalities": [
+            {"name": "Tarlac City", "barangays": ["Aguso", "Alvindia Segundo", "Amucao", "Armenia", "Asturias", "Atioc", "Balanti", "Baras-Baras", "Batang-Batang", "Binauganan", "Bora", "Burot", "Calingcuan", "Care", "Maliwalo", "Matatalaib", "Paraiso", "Poblacion", "San Isidro", "San Jose", "San Luis", "San Manuel", "San Miguel", "San Nicolas", "San Pablo", "San Rafael", "San Roque", "San Sebastian", "Santa Cruz", "Santa Maria", "Santo Cristo", "Sapang Maragul", "Suizo", "Tibag", "Trinidad"]}
+          ]
+        },
+        {
+          "name": "Nueva Ecija",
+          "municipalities": [
+            {"name": "Cabanatuan City", "barangays": ["Aduas Centro", "Aduas Norte", "Aduas Sur", "Bakero", "Bangad", "Barlis", "Caalibangbangan", "Communal", "Kapitan Pepe", "Mabini Extension", "Pagas", "Poblacion", "San Isidro", "San Josef Norte", "San Josef Sur", "Sangitan East", "Sangitan West", "Santa Arcadia", "Sumacab Este", "Sumacab Norte", "Sumacab Sur", "Valle Cruz", "Valdefuente"]}
+          ]
+        },
+        {
+          "name": "Zambales",
+          "municipalities": [
+            {"name": "Olongapo City", "barangays": ["Asinan", "Banicain", "Barretto", "East Bajac-Bajac", "East Tapinac", "Gordon Heights", "Kalaklan", "Mabayuan", "New Cabalan", "New Ilalim", "New Kababae", "New Kalalake", "Old Cabalan", "Pag-asa", "Santa Rita", "West Bajac-Bajac", "West Tapinac"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region IV-A - CALABARZON",
+      "provinces": [
+        {
+          "name": "Cavite",
+          "municipalities": [
+            {"name": "Bacoor City", "barangays": ["Alima", "Aniban I", "Aniban II", "Aniban III", "Aniban IV", "Aniban V", "Banalo", "Bayanan", "Campo Santo", "Daang Bukid", "Digman", "Dulong Bayan", "Habay I", "Habay II", "Kaingin", "Ligas I", "Ligas II", "Ligas III", "Mabolo I", "Mabolo II", "Mabolo III", "Maliksi I", "Maliksi II", "Maliksi III", "Molino I", "Molino II", "Molino III", "Molino IV", "Molino V", "Molino VI", "Molino VII", "Niog I", "Niog II", "Niog III", "P. F. Espiritu I", "P. F. Espiritu II", "P. F. Espiritu III", "P. F. Espiritu IV", "P. F. Espiritu V", "P. F. Espiritu VI", "P. F. Espiritu VII", "P. F. Espiritu VIII", "Panapaan I", "Panapaan II", "Panapaan III", "Panapaan IV", "Panapaan V", "Panapaan VI", "Panapaan VII", "Panapaan VIII", "Queens Row Central", "Queens Row East", "Queens Row West", "Real I", "Real II", "Sineguelasan", "Tabing Dagat", "Talaba I", "Talaba II", "Talaba III", "Talaba IV", "Talaba V", "Talaba VI", "Talaba VII", "Zapote I", "Zapote II", "Zapote III", "Zapote IV", "Zapote V"]},
+            {"name": "Dasmariñas City", "barangays": ["Burol I", "Burol II", "Burol III", "Burol Main", "Datu Esmael", "Emmanuel Bergado I", "Emmanuel Bergado II", "Fatima I", "Fatima II", "Fatima III", "Langkaan I", "Langkaan II", "Luzviminda I", "Luzviminda II", "Paliparan I", "Paliparan II", "Paliparan III", "Sabang", "Salawag", "Salitran I", "Salitran II", "Salitran III", "Salitran IV", "Sampaloc I", "Sampaloc II", "Sampaloc III", "Sampaloc IV", "Sampaloc V", "San Agustin I", "San Agustin II", "San Agustin III", "San Andres I", "San Andres II", "San Isidro Labrador I", "San Isidro Labrador II", "San Jose", "San Juan", "San Lorenzo Ruiz I", "San Lorenzo Ruiz II", "San Luis I", "San Luis II", "San Manuel I", "San Manuel II", "San Miguel I", "San Miguel II", "San Simon", "Santa Cristina I", "Santa Cristina II", "Santa Cruz I", "Santa Cruz II", "Santa Fe", "Santa Lucia", "Santa Maria", "Santo Cristo", "Santo Niño I", "Santo Niño II", "Victoria Reyes", "Zone I", "Zone I-A", "Zone II", "Zone III", "Zone IV"]},
+            {"name": "Imus City", "barangays": ["Alapan I-A", "Alapan I-B", "Alapan I-C", "Alapan II-A", "Alapan II-B", "Anabu I-A", "Anabu I-B", "Anabu I-C", "Anabu I-D", "Anabu I-E", "Anabu I-F", "Anabu I-G", "Anabu II-A", "Anabu II-B", "Anabu II-C", "Anabu II-D", "Anabu II-E", "Anabu II-F", "Bagong Silang", "Bayan Luma I", "Bayan Luma II", "Bayan Luma III", "Bayan Luma IV", "Bayan Luma V", "Bayan Luma VI", "Bayan Luma VII", "Bayan Luma VIII", "Bayan Luma IX", "Bucandala I", "Bucandala II", "Bucandala III", "Bucandala IV", "Bucandala V", "Buhay na Tubig", "Carsadang Bago I", "Carsadang Bago II", "Magdalo", "Maharlika", "Malagasang I-A", "Malagasang I-B", "Malagasang I-C", "Malagasang I-D", "Malagasang I-E", "Malagasang I-F", "Malagasang I-G", "Malagasang II-A", "Malagasang II-B", "Malagasang II-C", "Malagasang II-D", "Malagasang II-E", "Malagasang II-F", "Malagasang II-G", "Mariano Espeleta I", "Mariano Espeleta II", "Mariano Espeleta III", "Medez I-A", "Medez I-B", "Medez I-C", "Medez I-D", "Medez II-A", "Medez II-B", "Medez II-C", "Medez II-D", "Pag-asa I", "Pag-asa II", "Pag-asa III", "Palico I", "Palico II", "Palico III", "Palico IV", "Pasong Buaya I", "Pasong Buaya II", "Pasong Buaya I-C", "Pasong Buaya I-D", "Pinagsama", "Poblacion I-A", "Poblacion I-B", "Poblacion I-C", "Poblacion II-A", "Poblacion II-B", "Poblacion III-A", "Poblacion III-B", "Poblacion IV-A", "Poblacion IV-B", "Poblacion IV-C", "Poblacion IV-D", "Tanzang Luma I", "Tanzang Luma II", "Tanzang Luma III", "Tanzang Luma IV", "Tanzang Luma V", "Tanzang Luma VI", "Toclong I-A", "Toclong I-B", "Toclong I-C", "Toclong II-A", "Toclong II-B"]}
+          ]
+        },
+        {
+          "name": "Laguna",
+          "municipalities": [
+            {"name": "Calamba City", "barangays": ["Bagong Kalsada", "Banadero", "Banlic", "Barandal", "Batino", "Bubuyan", "Bucal", "Bunggo", "Burol", "Canlubang", "Halang", "Hornok", "Kay-Anlog", "La Mesa", "Laguerta", "Lawa", "Lecheria", "Lingga", "Looc", "Mabato", "Makiling", "Mapagong", "Masili", "Maunong", "Mayapa", "Milagrosa", "Paciano Rizal", "Pansol", "Parian", "Prinza", "Poblacion", "Punta", "Putol", "Real", "Saimsim", "Sampiruhan East", "Sampiruhan West", "San Cristobal", "San Jose", "San Juan", "Sirang Lupa", "Sucol", "Turbina", "Ulango", "Uwisan"]},
+            {"name": "San Pablo City", "barangays": ["Atisan", "Bagong Bayan I", "Bagong Bayan II", "Bagong Silang", "Concepcion", "Del Remedio", "Dolores", "San Antonio 1", "San Antonio 2", "San Bartolome", "San Buenaventura", "San Crispin", "San Cristobal", "San Diego", "San Francisco", "San Gabriel", "San Gregorio", "San Ignacio", "San Isidro", "San Joaquin", "San Jose", "San Juan", "San Lorenzo", "San Lucas 1", "San Lucas 2", "San Marcos", "San Mateo", "San Miguel", "San Nicolas", "San Pedro", "San Rafael", "San Roque", "San Vicente", "Santa Ana", "Santa Catalina", "Santa Cruz", "Santa Felomina", "Santa Isabel", "Santa Maria", "Santa Maria Magdalena", "Santa Monica", "Santa Veronica", "Santiago I", "Santiago II", "Santo Angel", "Santo Cristo", "Santo Niño", "Soledad"]}
+          ]
+        },
+        {
+          "name": "Batangas",
+          "municipalities": [
+            {"name": "Batangas City", "barangays": ["Alangilan", "Balagtas", "Balete", "Banaba Center", "Banaba Ibaba", "Banaba Kanluran", "Banaba Silangan", "Bolbok", "Bukal", "Calicanto", "Catandala", "Concepcion", "Conde Itaas", "Conde Labac", "Cuta", "Dalig", "Dela Paz", "Dela Paz Pulot Aplaya", "Dela Paz Pulot Itaas", "Dumuclay", "Gulod Itaas", "Gulod Labac", "Haligue Kanluran", "Haligue Silangan", "Ilijan", "Kumintang Ibaba", "Kumintang Ilaya", "Libjo", "Lumbang", "Mahabang Dahilig", "Malitam", "Maapas", "Malvar", "Manghinao Proper", "Manghinao Uno", "Matatalaib", "Pallocan Kanluran", "Pallocan Silangan", "Pinamucan Ibaba", "Pinamucan Proper", "Poblacion", "Sambat", "San Isidro", "San Jose Sico", "San Miguel", "San Pedro", "Santa Clara", "Santa Rita Aplaya", "Santa Rita Karsada", "Simlong", "Sorosoro Ibaba", "Sorosoro Ilaya", "Sorosoro Karsada", "Tabangao Ambulong", "Tabangao Aplaya", "Tabangao Dao", "Talahib Pandayan", "Talahib Payapa", "Tinga Itaas", "Tinga Labac", "Tulo", "Wawa"]},
+            {"name": "Lipa City", "barangays": ["Adya", "Anilao", "Balintawak", "Banaybanay", "Bolbok", "Bugtong na Pulo", "Bulacnin", "Bulaklakan", "Calamias", "Cumba", "Dagatan", "Halang", "Inosluban", "Laguerta", "Lobo", "Lumbang", "Mabini", "Marawoy", "Marauoy", "Mataas na Lupa", "Munting Pulo", "Paninsingin", "Pangao", "Pinagkawitan", "Pinagtongulan", "Plaridel", "Poblacion Barangay 1", "Poblacion Barangay 2", "Poblacion Barangay 3", "Poblacion Barangay 4", "Poblacion Barangay 5", "Poblacion Barangay 6", "Poblacion Barangay 7", "Poblacion Barangay 8", "Poblacion Barangay 9", "Poblacion Barangay 10", "Poblacion Barangay 11", "Poblacion Barangay 12", "Pusil", "Rizal", "Sabang", "Sampaguita", "San Benito", "San Carlos", "San Celestino", "San Francisco", "San Guillermo", "San Isidro", "San Jose", "San Lucas", "San Salvador", "San Sebastian", "Santo Niño", "Santo Toribio", "Sapac", "Sico", "Talisay", "Tambo", "Tangway", "Tibig", "Tinurik"]}
+          ]
+        },
+        {
+          "name": "Rizal",
+          "municipalities": [
+            {"name": "Antipolo City", "barangays": ["Bagong Nayon", "Beverly Hills", "Calawis", "Cupang", "Dalig", "Dela Paz", "Inarawan", "Mambugan", "Mayamot", "Muntindilaw", "Poblacion", "San Isidro", "San Jose", "San Juan", "San Luis", "San Roque", "Santa Cruz"]},
+            {"name": "Cainta", "barangays": ["San Andres", "San Isidro", "San Juan", "San Roque", "Santa Rosa", "Santo Domingo", "Santo Niño"]}
+          ]
+        },
+        {
+          "name": "Quezon",
+          "municipalities": [
+            {"name": "Lucena City", "barangays": ["Barangay 1", "Barangay 2", "Barangay 3", "Barangay 4", "Barangay 5", "Barangay 6", "Barangay 7", "Barangay 8", "Barangay 9", "Barangay 10", "Barra", "Bocohan", "Cotta", "Dalahican", "Domoit", "Gulang-Gulang", "Ibabang Dupay", "Ibabang Iyam", "Ibabang Talim", "Ilayang Dupay", "Ilayang Iyam", "Ilayang Talim", "Isabang", "Market View", "Mayao Castillo", "Mayao Crossing", "Mayao Kanluran", "Mayao Parada", "Mayao Silangan", "Ransohan", "Salinas", "Talao-Talao"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region IV-B - MIMAROPA",
+      "provinces": [
+        {
+          "name": "Palawan",
+          "municipalities": [
+            {"name": "Puerto Princesa City", "barangays": ["Bacungan", "Bahile", "Bancao-Bancao", "Binduyan", "Cabayugan", "Irawan", "Iwahig", "Langogan", "Luzviminda", "Mabuhay", "Macarascas", "Mangingisda", "Manalo", "Mandaragat", "Marufinas", "Milagrosa", "Model", "Napsan", "New Panggangan", "Princesa", "Salvacion", "San Jose", "San Manuel", "San Miguel", "San Pedro", "San Rafael", "Santa Cruz", "Santa Lourdes", "Santa Lucia", "Santa Monica", "Sicsican", "Tagburos", "Tagumpay", "Tiniguiban"]}
+          ]
+        },
+        {
+          "name": "Oriental Mindoro",
+          "municipalities": [
+            {"name": "Calapan City", "barangays": ["Balingayan", "Balite", "Baruyan", "Batino", "Bayanan I", "Bayanan II", "Biga", "Bucayao", "Bulusan", "Calero", "Camansihan", "Camilmil", "Canubing I", "Canubing II", "Comunal", "Guinobatan", "Gulod", "Ibaba East", "Ibaba West", "Ilaya", "Lalud", "Lazareto", "Libis", "Lumang Bayan", "Mahal na Pangalan", "Maidlang", "Malad", "Malamig", "Market Area", "Nag-Iba I", "Nag-Iba II", "Navotas", "Pachoca", "Palhi", "Panggalaan", "Parang", "Patas", "Personas", "Poblacion", "Sapul", "Silonay", "Suqui", "Tawiran", "Tibag"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region V - Bicol Region",
+      "provinces": [
+        {
+          "name": "Albay",
+          "municipalities": [
+            {"name": "Legazpi City", "barangays": ["Arimbay", "Bagong Abreha", "Bagumbayan", "Banquerohan", "Bigaa", "Binanuahan", "Bitano", "Bonot", "Buenavista", "Buyuan", "Cabagñan", "Cagbacong", "Cruzada", "Dap-Dap", "Em's Barrio", "Homapon", "Imalnod", "Kawit-East", "Kawit-West", "Lamba", "Mabinit", "Maslog", "Pinaric", "Poblacion", "Rawis", "San Francisco", "San Roque", "Taysan"]}
+          ]
+        },
+        {
+          "name": "Camarines Sur",
+          "municipalities": [
+            {"name": "Naga City", "barangays": ["Abella", "Bagumbayan Norte", "Bagumbayan Sur", "Balatas", "Calauag", "Cararayan", "Carolina", "Concepcion Grande", "Concepcion Pequeña", "Dayangdang", "Del Rosario", "Dinaga", "Igualdad Interior", "Lerma", "Liboton", "Mabolo", "Pacol", "Panicuason", "Peñafrancia", "Sabang", "San Felipe", "San Francisco", "San Isidro", "Santa Cruz", "Tabuco", "Tinago", "Triangulo"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region VI - Western Visayas",
+      "provinces": [
+        {
+          "name": "Iloilo",
+          "municipalities": [
+            {"name": "Iloilo City", "barangays": ["Arevalo", "Balabago", "Baldoza", "Bantud", "Benedicto", "Bito-on", "Bolilao", "Bonifacio Tanza", "Buhang", "Buntatala", "Calahunan", "Cubay", "Dungon A", "Dungon B", "East Baluarte", "East Timawa", "Fajardo", "Flora Ganti", "Gloria", "Hipodromo", "Ingore", "Jalandoni Estate", "Jereos", "Kahirupan", "Kauswagan", "La Paz", "Laguda", "Lanit", "Lapuz Norte", "Lapuz Sur", "Leganes", "Loboc", "Luna", "M.H. del Pilar", "Maasin", "Machuca", "Mansaya", "Obrero", "Oñate de Leon", "Ortiz", "Our Lady of Fatima", "Our Lady of Lourdes", "Quintin Salas", "Railway", "Rizal Estanzuela", "Rizal Ibarra", "Rizal Palapala I", "Rizal Palapala II", "Roxas Village", "Sambag", "San Felix", "San Isidro", "San Jose", "San Juan", "San Nicolas", "San Pedro", "San Rafael", "San Roque", "San Vicente", "Santa Cruz", "Santa Filomena", "Santa Rosa", "Santo Niño Norte", "Santo Niño Sur", "Santo Rosario-Duran", "Simon Ledesma", "So-oc", "Sooc", "Tabuc Suba", "Tabucan", "Tacas", "Tagbac", "Tanza-Esperanza", "Ticud", "Timawa Tanza I", "Timawa Tanza II", "Ungka", "Veterans Village"]}
+          ]
+        },
+        {
+          "name": "Negros Occidental",
+          "municipalities": [
+            {"name": "Bacolod City", "barangays": ["Alijis", "Banago", "Bata", "Cabug", "Estefania", "Felisa", "Granada", "Handumanan", "Mandalagan", "Mansilingan", "Montevista", "Pahanocoy", "Punta Taytay", "Reclamation Area", "Singcang-Airport", "Sum-ag", "Taculing", "Tangub", "Villamonte", "Vista Alegre"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region VII - Central Visayas",
+      "provinces": [
+        {
+          "name": "Cebu",
+          "municipalities": [
+            {"name": "Cebu City", "barangays": ["Apas", "Banilad", "Basak Pardo", "Basak San Nicolas", "Bonbon", "Busay", "Calamba", "Capitol Site", "Carreta", "Cogon Pardo", "Cogon Ramos", "Day-as", "Ermita", "Guadalupe", "Inayawan", "Kasambagan", "Kinasang-an Pardo", "Labangon", "Lahug", "Lorega San Miguel", "Lusaran", "Luz", "Mabini", "Mabolo", "Pahina Central", "Pahina San Nicolas", "Parian", "Pardo", "Poblacion Pardo", "Pung-ol-Sibugay", "Quiot Pardo", "Sambag I", "Sambag II", "San Antonio", "San Jose", "San Nicolas Central", "San Roque", "Santa Cruz", "Suba", "T. Padilla", "Talamban", "Tisa", "Zapatera"]},
+            {"name": "Lapu-Lapu City", "barangays": ["Agus", "Babag", "Bankal", "Basak", "Buaya", "Calawisan", "Canjulao", "Caubian", "Gun-ob", "Ibo", "Looc", "Mactan", "Maribago", "Marigondon", "Pajac", "Pajo", "Poblacion", "Punta Engaño", "Pusok", "Sabang", "San Vicente", "Santa Rosa", "Suba-Basbas", "Talima", "Tingo", "Tungasan"]},
+            {"name": "Mandaue City", "barangays": ["Alang-Alang", "Bakilid", "Banilad", "Basak", "Cabancalan", "Cambaro", "Canduman", "Casili", "Casuntingan", "Centro", "Cubacub", "Guizo", "Ibabao-Estancia", "Jagobiao", "Labogon", "Looc", "Maguikay", "Mantuyong", "Opao", "Pagsabungan", "Pakna-an", "Subangdaku", "Tabok", "Tawason", "Tingub", "Tipolo", "Umapad"]}
+          ]
+        },
+        {
+          "name": "Bohol",
+          "municipalities": [
+            {"name": "Tagbilaran City", "barangays": ["Bool", "Booy", "Cabawan", "Cogon", "Dao", "Dampas", "Manga", "Mansasa", "Poblacion I", "Poblacion II", "Poblacion III", "San Isidro", "Taloto", "Tiptip", "Ubujan"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region VIII - Eastern Visayas",
+      "provinces": [
+        {
+          "name": "Leyte",
+          "municipalities": [
+            {"name": "Tacloban City", "barangays": ["Abucay", "Anibong", "Barangay 1", "Barangay 2", "Barangay 3", "Barangay 5", "Barangay 6", "Barangay 7", "Barangay 8", "Barangay 12", "Barangay 48", "Barangay 83-A Apitong", "Barangay 87 San Jose", "Barangay 109 V&G Subd", "Cabalawan", "Caibaan", "Diit", "Fatima Village", "Marasbaras", "Nula-Tula", "Palanog", "Sagkahan", "San Jose", "Santo Niño", "Suhi", "Tacloban East", "Tigbao", "Utap", "V&G Subd"]}
+          ]
+        },
+        {
+          "name": "Samar (Western Samar)",
+          "municipalities": [
+            {"name": "Catbalogan City", "barangays": ["Barangay 1 (Poblacion)", "Barangay 2 (Poblacion)", "Barangay 3 (Poblacion)", "Barangay 4 (Poblacion)", "Barangay 5 (Poblacion)", "Barangay 6 (Poblacion)", "Barangay 7 (Poblacion)", "Barangay 8 (Poblacion)", "Bunuanan", "Guinsorongan", "Maulong", "Mercedes", "Muñoz", "San Andres", "San Pablo"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region IX - Zamboanga Peninsula",
+      "provinces": [
+        {
+          "name": "Zamboanga del Sur",
+          "municipalities": [
+            {"name": "Zamboanga City", "barangays": ["Arena Blanco", "Ayala", "Baliwasan", "Boalan", "Cabaluay", "Cabatangan", "Canelar", "Cawit", "Culianan", "Divisoria", "Guiwan", "Guisao", "La Paz", "Labuan", "Lanzones", "Licomo", "Maasin", "Manicahan", "Mercedes", "Muti", "Pasonanca", "Putik", "Recodo", "Rio Hondo", "San Jose Cawa-Cawa", "San Jose Gusu", "San Roque", "Santa Catalina", "Santa Maria", "Santo Niño", "Sinunoc", "Sta. Barbara", "Talon-Talon", "Talisayan", "Tetuan", "Tugbungan", "Tumaga", "Vitali", "Zambowood", "Zone I", "Zone II", "Zone III", "Zone IV"]}
+          ]
+        },
+        {
+          "name": "Zamboanga del Norte",
+          "municipalities": [
+            {"name": "Dipolog City", "barangays": ["Barra", "Biasong", "Central", "Cogon", "Diwan", "Estaka", "Galas", "Gulayon", "Lugdungan", "Minaog", "Miputak", "Olingan", "Poblacion", "Polo", "Sicayab", "Sinaman", "Turno"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region X - Northern Mindanao",
+      "provinces": [
+        {
+          "name": "Misamis Oriental",
+          "municipalities": [
+            {"name": "Cagayan de Oro City", "barangays": ["Agusan", "Baikingon", "Balulang", "Bonbon", "Bulua", "Bugo", "Camaman-an", "Canitoan", "Carmen", "Consolacion", "Cugman", "Gusa", "Iponan", "Kauswagan", "Lapasan", "Macabalan", "Macasandig", "Nazareth", "Patag", "Puntod", "Tablon", "Tignapoloan", "Nazareth"]}
+          ]
+        },
+        {
+          "name": "Bukidnon",
+          "municipalities": [
+            {"name": "Malaybalay City", "barangays": ["Aglayan", "Bangcud", "Busdi", "Cabangahan", "Caburacanan", "Canayan", "Capitan Angel", "Casisang", "Dalwangan", "Imbayao", "Indalaza", "Kalasungay", "Laguitas", "Laneao", "Linabo", "Managok", "Manalog", "Mapayag", "Mapulo", "Miglamin", "Patpat", "Poblacion", "Saint Peter", "San Jose", "San Martin", "Simaya", "Sumpong", "Violeta"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region XI - Davao Region",
+      "provinces": [
+        {
+          "name": "Davao del Sur",
+          "municipalities": [
+            {"name": "Davao City", "barangays": ["Agdao", "Bangkal", "Baguio", "Bajada", "Bucana", "Buhangin", "Bunawan", "Cabantian", "Callawa", "Catalunan Grande", "Catalunan Pequeño", "Communal", "Datu Salumay", "Dumoy", "Ecoland", "Eden", "Gov. Paciano Bangoy", "Gov. Vicente Duterte", "Hizon", "Indangan", "Langub", "Leon Garcia", "Ma-a", "Maa", "Mandug", "Matina Aplaya", "Matina Crossing", "Matina Pangi", "Mintal", "Mabuhay", "Pampanga", "Panacan", "Paquibato", "Paradise Embak", "Poblacion", "Sasa", "Sirib", "Subasta", "Talomo", "Tamayong", "Tibungco", "Tigatto", "Toril", "Tugbok", "Waan"]}
+          ]
+        },
+        {
+          "name": "Davao del Norte",
+          "municipalities": [
+            {"name": "Tagum City", "barangays": ["Apokon", "Bincungan", "Busaon", "Canocotan", "Cuambogan", "La Filipina", "Liboganon", "Madaum", "Magdum", "Magugpo East", "Magugpo North", "Magugpo Poblacion", "Magugpo South", "Magugpo West", "Mankilam", "New Balamban", "Nueva Fuerza", "Pagsabangan", "Pandapan", "San Agustin", "San Isidro", "San Miguel", "Visayan Village"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region XII - SOCCSKSARGEN",
+      "provinces": [
+        {
+          "name": "South Cotabato",
+          "municipalities": [
+            {"name": "General Santos City", "barangays": ["Apopong", "Baluan", "Batomelong", "Buayan", "Calumpang", "City Heights", "Conel", "Dadiangas East", "Dadiangas North", "Dadiangas South", "Dadiangas West", "Fatima", "Labangal", "Lagao", "Ligaya", "Mabuhay", "San Isidro", "San Jose", "Siguel", "Sinawal", "Tambler", "Tinagacan", "Upper Labay"]}
+          ]
+        },
+        {
+          "name": "Cotabato",
+          "municipalities": [
+            {"name": "Kidapawan City", "barangays": ["Amas", "Amazion", "Balabag", "Balindog", "Binoligan", "Gayola", "Ginatilan", "Ilomavis", "Indangan", "Junction", "Kalaisan", "Lanao", "Linangkob", "Luvimin", "Macabolig", "Manongol", "Marbel", "Meohao", "Nuangan", "Onica", "Paco", "Patadon", "Perez", "Poblacion", "San Isidro", "Singao", "Sudapin", "Sikitan"]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region XIII - Caraga",
+      "provinces": [
+        {
+          "name": "Agusan del Norte",
+          "municipalities": [
+            {"name": "Butuan City", "barangays": ["Agao", "Agusan Pequeño", "Ampayon", "Amparo", "Anticala", "Antongalon", "Babag", "Baan Km 3", "Baan Riverside Pob", "Babag", "Bading Pob.", "Bancasi", "Banza", "Basag", "Bitan-agan", "Bit-os", "Bonbon", "Buhangin Pob.", "Dagohoy Pob.", "Dankias", "De Gracia", "Diego Silang Pob.", "Don Francisco", "Doongan", "Dulag", "Dumalagan", "Golden Ribbon", "Holy Redeemer Pob.", "Humabon Pob.", "Imadejas Pob.", "Jose Rizal Pob.", "Kinamlutan", "Langihan", "Lemon", "Leon Kilat Pob.", "Libertad", "Limaha Pob.", "Los Angeles", "Lumbocan", "Mahay", "Mahogany Pob.", "Maibu", "Mandamo", "Manila de Bugabus", "Maon Pob.", "Masao", "Maug", "New Society Village Pob.", "Nong-Nong", "Obrero Pob.", "Ong Yiu Pob.", "Pagatpatan", "Pangabugan", "Pianing", "Pigdaulan", "Pinamanculan", "Port Poyohon Pob.", "Rajah Soliman Pob.", "Rizal Pob.", "San Ignacio Pob.", "San Mateo", "San Vicente", "Sikatuna Pob.", "Silongan Pob.", "Sumile", "Sumilihon", "Tagabaca", "Taguibo", "Taligaman", "Tiniwisan", "Urduja Pob.", "Villa Kananga"]}
+          ]
+        },
+        {
+          "name": "Surigao del Norte",
+          "municipalities": [
+            {"name": "Surigao City", "barangays": ["Anomar", "Buenavista", "Burungkot Pob.", "Cab-ilan", "Canlanipa", "Cantiasay", "Cebolin Pob.", "Dapdap Pob.", "Day-asan", "Ipil Pob.", "Lipata", "Lisondra Pob.", "Luna", "Mabini Pob.", "Mabua", "Mapawa", "Mat-i", "Nabago", "Nonoc", "Poctoy", "Rizal Pob.", "Sabang", "San Isidro", "San Juan", "San Pedro Pob.", "Serna Pob.", "Sidlakan Pob.", "Silop", "Sugbay Pob.", "Sukailang", "Taft Pob.", "Togbongon", "Trinidad", "Washington Pob."]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "provinces": [
+        {
+          "name": "Lanao del Sur",
+          "municipalities": [
+            {"name": "Marawi City", "barangays": ["Bangon", "Basak Malutlut", "Beyad-Mortad", "Bito Buadi Itowa", "Bito Buadi Parba", "Bubong Lumbac", "Bubong Madaya", "Cadayonan", "Daguduban", "Dansalan", "Dayawan", "Dulay", "East Basak", "Fort", "Gadongan", "Kapantaran", "Kilala", "Lilod Madaya", "Lumbac Toros", "Lumbaca Unayan", "Marinaut East", "Marinaut West", "Matampay", "Mipaga", "Panggao Saduc", "Papandayan", "Poblacion", "Rapasun MSU", "Raya Madaya I", "Raya Madaya II", "Rorogagus East", "Rorogagus Proper", "Saduc", "Sagonsongan", "Sangcai Dansalan", "Somiorang", "South Madaya", "Sugod", "Tampilong", "Timbangalan", "Tolali", "Tuca", "Wawalayan Calocan", "Wawalayan Marinaut"]}
+          ]
+        },
+        {
+          "name": "Maguindanao del Norte",
+          "municipalities": [
+            {"name": "Cotabato City", "barangays": ["Bagua I", "Bagua II", "Bagua III", "Kalanganan", "Kalanganan II", "Mother Barangay Poblacion I", "Poblacion II", "Poblacion III", "Poblacion IV", "Poblacion V", "Poblacion VI", "Poblacion VII", "Poblacion VIII", "Poblacion IX", "Rosary Heights I", "Rosary Heights II", "Rosary Heights III", "Rosary Heights IV", "Rosary Heights V", "Rosary Heights VI", "Rosary Heights VII", "Rosary Heights VIII", "Rosary Heights IX", "Rosary Heights X", "Rosary Heights XI", "Rosary Heights XII", "Rosary Heights XIII", "Tamontaka"]}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Configure the HTML Sanitizer for any user-supplied rich-text content.
+# By default, strip everything except basic safe elements.
+# See https://symfony.com/doc/current/html_sanitizer.html
+framework:
+    html_sanitizer:
+        sanitizers:
+            app.text_sanitizer:
+                # Allow only basic inline formatting — no scripts, iframes, etc.
+                allow_safe_elements: true
+                block_elements:
+                    - script
+                    - iframe
+                    - object
+                    - embed
+                    - form
+                    - input
+                    - textarea
+                    - button
+                    - select
+                    - option

@@ -1,0 +1,142 @@
+{% extends 'admin/layout.html.twig' %}
+
+{% block title %}{{ feedTitle }} — Announcements{% endblock %}
+{% block page_title %}{{ feedTitle }}{% endblock %}
+{% block page_subtitle %}{{ feedSubtitle }}{% endblock %}
+
+{% block topbar_actions %}
+<a href="{{ path('admin_announcements_new', mission is not null ? {mission: mission.id} : {mission: 'public'}) }}" class="btn btn-sm btn-primary btn-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+    </svg>
+    New Post
+</a>
+<a href="{{ path('admin_announcements_index') }}" class="btn btn-sm btn-secondary btn-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 15 3 9m0 0 6-6M3 9h12a6 6 0 0 1 0 12h-3" />
+    </svg>
+    All Boards
+</a>
+{% endblock %}
+
+{% block content %}
+{# ===== Feed Header ===== #}
+<div class="feed-header">
+    <div class="feed-header-info">
+        <div class="feed-header-icon {{ isPublic ? 'public' : 'mission' }}">
+            {% if isPublic %}
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
+            </svg>
+            {% else %}
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.34 15.84c-.688-.06-1.386-.09-2.09-.09H7.5a4.5 4.5 0 1 1 0-9h.75c.704 0 1.402-.03 2.09-.09m0 9.18c.253.962.584 1.892.985 2.783.247.55.06 1.21-.463 1.511l-.657.38c-.551.318-1.26.117-1.527-.461a20.845 20.845 0 0 1-1.44-4.282m3.102.069a18.03 18.03 0 0 1-.59-4.59c0-1.586.205-3.124.59-4.59m0 9.18a23.848 23.848 0 0 1 8.835 2.535M10.34 6.66a23.847 23.847 0 0 0 8.835-2.535m0 0A23.74 23.74 0 0 0 18.795 3m.38 1.125a23.91 23.91 0 0 1 1.014 5.395m-1.014 8.855c-.118.38-.245.754-.38 1.125m.38-1.125a23.91 23.91 0 0 0 1.014-5.395m0-3.46c.495.413.811 1.035.811 1.73 0 .695-.316 1.317-.811 1.73m0-3.46a24.347 24.347 0 0 1 0 3.46" />
+            </svg>
+            {% endif %}
+        </div>
+        <div>
+            <h2>{{ feedTitle }}</h2>
+            <p>{{ announcements|length }} announcement{{ announcements|length != 1 ? 's' : '' }}</p>
+        </div>
+    </div>
+</div>
+
+{# ===== Announcements Feed ===== #}
+{% if announcements|length > 0 %}
+<div class="announcements-feed">
+    {% for announcement in announcements %}
+    <div class="announcement-card {{ announcement.isPinned ? 'pinned' : '' }}">
+        {% if announcement.isPinned %}
+        <div class="announcement-pin-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor">
+                <path d="M8.5 1.5a.5.5 0 0 0-1 0v2.036a5.5 5.5 0 0 0-3.476 1.795L2.61 6.808a.5.5 0 0 0 .39.692h4.5v4l-1.35 4.05a.5.5 0 0 0 .474.658h.752a.5.5 0 0 0 .474-.342L9.5 11.5v-4h4.5a.5.5 0 0 0 .39-.692l-1.414-1.477A5.5 5.5 0 0 0 9.5 3.536V1.5Z" />
+            </svg>
+            Pinned
+        </div>
+        {% endif %}
+
+        <div class="announcement-card-header">
+            <div class="announcement-author">
+                <div class="announcement-avatar">
+                    {{ announcement.author.firstName|first|upper }}{{ announcement.author.lastName|first|upper }}
+                </div>
+                <div class="announcement-meta">
+                    <strong>{{ announcement.author.fullName }}</strong>
+                    <span>{{ announcement.createdAt|date('M d, Y \\a\\t g:i A') }}</span>
+                </div>
+            </div>
+            <div class="announcement-actions">
+                <form method="post" action="{{ path('admin_announcements_toggle_pin', {id: announcement.id}) }}" style="display:inline">
+                    <input type="hidden" name="_token" value="{{ csrf_token('toggle_pin') }}">
+                    <button type="submit" class="table-action-btn" title="{{ announcement.isPinned ? 'Unpin' : 'Pin' }}">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="{{ announcement.isPinned ? 'currentColor' : 'none' }}" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0Z" />
+                        </svg>
+                    </button>
+                </form>
+                <a href="{{ path('admin_announcements_edit', {id: announcement.id}) }}" class="table-action-btn" title="Edit">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10" />
+                    </svg>
+                </a>
+                <button type="button" class="table-action-btn danger" title="Delete" onclick="openDeleteModal('{{ announcement.title|e('js') }}', '{{ path('admin_announcements_delete', {id: announcement.id}) }}')">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <a href="{{ path('admin_announcements_show', {id: announcement.id}) }}" class="announcement-card-body">
+            <h3>{{ announcement.title }}</h3>
+            <p>{{ announcement.excerpt }}</p>
+        </a>
+
+        <div class="announcement-card-footer">
+            {% if announcement.mission %}
+            <span class="badge badge-purple">{{ announcement.mission.name }}</span>
+            {% else %}
+            <span class="badge badge-blue">Public</span>
+            {% endif %}
+            {% if announcement.updatedAt > announcement.createdAt %}
+            <span class="announcement-edited">edited {{ announcement.updatedAt|date('M d, Y') }}</span>
+            {% endif %}
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="card">
+    <div class="card-body">
+        <div class="empty-state">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.34 15.84c-.688-.06-1.386-.09-2.09-.09H7.5a4.5 4.5 0 1 1 0-9h.75c.704 0 1.402-.03 2.09-.09m0 9.18c.253.962.584 1.892.985 2.783.247.55.06 1.21-.463 1.511l-.657.38c-.551.318-1.26.117-1.527-.461a20.845 20.845 0 0 1-1.44-4.282m3.102.069a18.03 18.03 0 0 1-.59-4.59c0-1.586.205-3.124.59-4.59m0 9.18a23.848 23.848 0 0 1 8.835 2.535M10.34 6.66a23.847 23.847 0 0 0 8.835-2.535m0 0A23.74 23.74 0 0 0 18.795 3m.38 1.125a23.91 23.91 0 0 1 1.014 5.395m-1.014 8.855c-.118.38-.245.754-.38 1.125m.38-1.125a23.91 23.91 0 0 0 1.014-5.395m0-3.46c.495.413.811 1.035.811 1.73 0 .695-.316 1.317-.811 1.73m0-3.46a24.347 24.347 0 0 1 0 3.46" />
+            </svg>
+            <p>No announcements yet. <a href="{{ path('admin_announcements_new', mission is not null ? {mission: mission.id} : {mission: 'public'}) }}">Create the first one</a></p>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+{# ===== Delete Confirmation Modal ===== #}
+<div class="modal-overlay" id="deleteModal">
+    <div class="modal-dialog">
+        <div class="modal-body">
+            <div class="modal-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" />
+                </svg>
+            </div>
+            <h3>Delete Announcement</h3>
+            <p>Are you sure you want to delete <strong id="deleteItemName"></strong>? This action cannot be undone.</p>
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-sm btn-secondary" onclick="closeDeleteModal()">Cancel</button>
+            <form id="deleteForm" method="post">
+                <input type="hidden" name="_token" value="{{ csrf_token('delete') }}">
+                <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

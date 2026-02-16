@@ -1,0 +1,89 @@
+{% extends 'admin/layout.html.twig' %}
+
+{% block title %}{{ announcement is defined ? 'Edit Announcement' : 'New Announcement' }}{% endblock %}
+{% block page_title %}{{ announcement is defined ? 'Edit Announcement' : 'New Announcement' }}{% endblock %}
+{% block page_subtitle %}{{ announcement is defined ? 'Update announcement details' : 'Create a new announcement' }}{% endblock %}
+
+{% block topbar_actions %}
+<a href="{{ path('admin_announcements_index') }}" class="btn btn-sm btn-secondary btn-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 15 3 9m0 0 6-6M3 9h12a6 6 0 0 1 0 12h-3" />
+    </svg>
+    Back to Boards
+</a>
+{% endblock %}
+
+{% block content %}
+<form method="post" novalidate>
+    <input type="hidden" name="_token" value="{{ csrf_token(announcement is defined ? 'edit_announcement' : 'new_announcement') }}">
+
+    <div class="form-card">
+        <div class="form-card-header">
+            <div class="form-card-header-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10.34 15.84c-.688-.06-1.386-.09-2.09-.09H7.5a4.5 4.5 0 1 1 0-9h.75c.704 0 1.402-.03 2.09-.09m0 9.18c.253.962.584 1.892.985 2.783.247.55.06 1.21-.463 1.511l-.657.38c-.551.318-1.26.117-1.527-.461a20.845 20.845 0 0 1-1.44-4.282m3.102.069a18.03 18.03 0 0 1-.59-4.59c0-1.586.205-3.124.59-4.59m0 9.18a23.848 23.848 0 0 1 8.835 2.535M10.34 6.66a23.847 23.847 0 0 0 8.835-2.535m0 0A23.74 23.74 0 0 0 18.795 3m.38 1.125a23.91 23.91 0 0 1 1.014 5.395m-1.014 8.855c-.118.38-.245.754-.38 1.125m.38-1.125a23.91 23.91 0 0 0 1.014-5.395m0-3.46c.495.413.811 1.035.811 1.73 0 .695-.316 1.317-.811 1.73m0-3.46a24.347 24.347 0 0 1 0 3.46" />
+                </svg>
+            </div>
+            <div class="form-card-header-text">
+                <h2>Announcement Details</h2>
+                <p>Fill in the announcement information</p>
+            </div>
+        </div>
+        <div class="form-card-body">
+            <div class="form-row">
+                <div class="form-group" style="flex:2">
+                    <label class="form-label" for="title">Title <span class="required">*</span></label>
+                    <div class="admin-input-icon">
+                        <span class="input-prefix-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 0 1 1.037-.443 48.282 48.282 0 0 0 5.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z" />
+                            </svg>
+                        </span>
+                        <input type="text" id="title" name="title" class="form-control {{ errors.title is defined ? 'is-invalid' : '' }}" value="{{ announcement.title|default('') }}" placeholder="Enter announcement title" required>
+                    </div>
+                    {% if errors.title is defined %}
+                        <div class="form-error">{{ errors.title }}</div>
+                    {% endif %}
+                </div>
+                <div class="form-group" style="flex:1">
+                    <label class="form-label" for="mission_id">Board</label>
+                    <select id="mission_id" name="mission_id" class="form-control">
+                        <option value="public" {{ (preselectedMissionId|default('') == 'public' or preselectedMissionId|default('') == '') ? 'selected' : '' }}>Public (All Missions)</option>
+                        {% for mission in missions %}
+                        <option value="{{ mission.id }}" {{ preselectedMissionId|default('') == mission.id ? 'selected' : '' }}>{{ mission.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="content">Content <span class="required">*</span></label>
+                <textarea id="content" name="content" class="form-control {{ errors.content is defined ? 'is-invalid' : '' }}" rows="8" placeholder="Write your announcement here..." required>{{ announcement.content|default('') }}</textarea>
+                {% if errors.content is defined %}
+                    <div class="form-error">{{ errors.content }}</div>
+                {% endif %}
+            </div>
+
+            <div class="form-group">
+                <label class="form-check-label">
+                    <input type="checkbox" name="is_pinned" value="1" class="form-check-input" {{ (announcement is defined and announcement.isPinned) ? 'checked' : '' }}>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" style="width:14px;height:14px;vertical-align:-2px;margin-right:4px;color:var(--color-amber-500, #f59e0b)">
+                        <path d="M8.5 1.5a.5.5 0 0 0-1 0v2.036a5.5 5.5 0 0 0-3.476 1.795L2.61 6.808a.5.5 0 0 0 .39.692h4.5v4l-1.35 4.05a.5.5 0 0 0 .474.658h.752a.5.5 0 0 0 .474-.342L9.5 11.5v-4h4.5a.5.5 0 0 0 .39-.692l-1.414-1.477A5.5 5.5 0 0 0 9.5 3.536V1.5Z" />
+                    </svg>
+                    Pin this announcement to the top
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-actions">
+        <a href="{{ path('admin_announcements_index') }}" class="btn btn-secondary">Cancel</a>
+        <button type="submit" class="btn btn-primary btn-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" />
+            </svg>
+            {{ announcement is defined ? 'Update Announcement' : 'Publish Announcement' }}
+        </button>
+    </div>
+</form>
+{% endblock %}
